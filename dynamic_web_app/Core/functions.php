@@ -15,11 +15,11 @@ function urlIs($value) {
 };
 
 function abort($status = Response::NOT_FOUND, $message = 'Page Not Found') {
-    http_response_code($status);
+        http_response_code($status);
 
-    echo $message;
+        echo $message;
 
-    die();
+        die();
 };
 
 function authorize($condition, $status = Response::FORBIDDEN) {
