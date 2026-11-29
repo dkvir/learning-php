@@ -1,7 +1,9 @@
 <?php 
 
-//connect to MySQL Database, and execute a query
+namespace Core;
 
+use PDO;
+//connect to MySQL Database, and execute a query
 Class Database {
     public $connection;
     public $statement;
