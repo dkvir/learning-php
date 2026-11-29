@@ -1,5 +1,5 @@
-<?php require 'views/partials/header.php' ?>
-<?php require 'views/partials/nav.php'; ?>
+<?php require base_path(  'views/partials/header.php') ?>
+<?php require base_path('views/partials/nav.php') ?>
 
 <section class="mx-auto max-w-3xl px-6 py-12 sm:py-16">
     <div class="mb-8">
@@ -29,4 +29,4 @@
     </form>
 </section>
 
-<?php require 'views/partials/footer.php' ?>
+<?php require base_path('views/partials/footer.php') ?>

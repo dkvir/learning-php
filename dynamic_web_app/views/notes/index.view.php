@@ -1,5 +1,5 @@
-<?php require  'views/partials/header.php' ?>
-<?php require 'views/partials/nav.php'; ?>
+<?php require base_path('views/partials/header.php') ?>
+<?php require base_path('views/partials/nav.php') ?>
 
 <section class="p-10">
     <h1 class="text-lg font-semibold"><?= "$heading" ?></h1>
@@ -17,4 +17,4 @@
     <a href="/notes/create" class="text-blue-500 hover:underline mt-5 block">Create a Note...</a>
 </section>
 
-<?php require  'views/partials/footer.php' ?>
+<?php require base_path('views/partials/footer.php') ?>
