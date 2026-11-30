@@ -8,7 +8,7 @@
         <p class="mt-3 text-base leading-7 text-slate-600">Capture an idea, reminder, or anything you want to come back to.</p>
     </div>
 
-    <form method="POST" class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+    <form method="POST" action="/notes" class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
         <div>
             <label for="body" class="mb-2 block text-sm font-semibold text-slate-800">Note</label>
             <textarea id="body" name="body" rows="8" placeholder="Start writing your note..." class="block w-full resize-y rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-base leading-7 text-slate-900 shadow-inner outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-100"></textarea>
