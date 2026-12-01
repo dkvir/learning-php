@@ -7,5 +7,11 @@
             <li><a href="/notes" class="<?= urlIs('/notes') ? 'bg-slate-100 font-bold text-black' : 'font-medium' ?> inline-flex rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900">Notes</a></li>
             <li><a href="/contact" class="<?= urlIs('/contact') ? 'bg-slate-100 font-bold text-black' : 'font-medium' ?> inline-flex rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900">Contact</a></li>
         </ul>
+
+        <?php if($_SESSION['user'] ?? false) : ?>
+            <p><?= htmlspecialchars($_SESSION['user']['email'] ?? '') ?></p>
+        <?php else : ?>
+            <a href="/register">Registration</a>
+        <?php endif; ?>
     </nav>
 </header>
