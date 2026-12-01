@@ -18,6 +18,7 @@
                         type="email"
                         autocomplete="email"
                         placeholder="you@example.com"
+                        value="<?= old('email') ?>"
                         class="block w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-base text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-100"
                     >
 

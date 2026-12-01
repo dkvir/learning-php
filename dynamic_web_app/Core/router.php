@@ -59,6 +59,10 @@ class Router {
         $this->abort();
     }
 
+    public function previousUrl() {
+        return $_SERVER['HTTP_REFERER'];
+    }
+
     protected function abort($status = Response::NOT_FOUND, $message = 'Page Not Found') {
         http_response_code($status);
 
