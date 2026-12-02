@@ -1,0 +1,26 @@
+{
+  "name": "apple/dynamic_web_app",
+  "authors": [
+    {
+      "name": "dkvir",
+      "email": "kvirika137@gmail.com"
+    }
+  ],
+  "require": {
+    "illuminate/collections": "^13.45"
+  },
+  "autoload": {
+    "psr-4": {
+      "Core\\": "Core/",
+      "Http\\": "Http/"
+    }
+  },
+  "require-dev": {
+    "pestphp/pest": "^5.3"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}
